@@ -1,8 +1,7 @@
 // Seed data demo untuk development.
 // KEAMANAN: menolak berjalan di production kecuali ALLOW_DEMO_SEED=true di-set secara eksplisit.
 
-import { PrismaClient, BookingStatus, Role } from "@prisma/client";
-import { createHash } from "crypto";
+import { PrismaClient, Role } from "@prisma/client";
 
 // Gunakan bcryptjs untuk hash password (cost 12 sesuai AGENTS.md).
 // eslint-disable-next-line @typescript-eslint/no-require-imports
